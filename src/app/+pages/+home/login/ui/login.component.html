@@ -1,0 +1,8 @@
+<div class="nam">
+    <div class="berand">daylino</div>
+
+    <input [(ngModel)]="typ" type="text" placeholder="نام خود را وارد کنید ">
+    <input [(ngModel)]="typi" type="text" placeholder="جنسیت را وارد کنید">
+    <div><button [disabled]="typ==''||typi==''" (click)="login()">ورود</button></div>
+    <div class="bazgasht"><a routerLink="/home">بازگشت</a></div>
+</div>

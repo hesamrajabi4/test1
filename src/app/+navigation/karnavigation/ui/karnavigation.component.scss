@@ -1,0 +1,61 @@
+.esm {
+    margin: 0% 40%;
+    border-radius: 2em;
+    border: solid rgb(16, 155, 16) 0.3em;
+}
+
+.baner {
+    background-color: dimgrey;
+    color: white;
+    font-size: xx-large;
+    text-align: center;
+    padding: 1em;
+    border-radius: 0.1em;
+    font-family: "Times New Roman", Times, serif;
+    margin: 0em 1em;
+
+}
+
+.side {
+
+    display: none;
+}
+
+a {
+    color: rgb(0, 0, 0);
+    padding: 1em;
+    font-size: large;
+    text-decoration: none;
+}
+
+.icon {
+
+    text-align: left;
+    font-size: large;
+    margin: 0.5em 2em;
+}
+
+i {
+
+    border-radius: 1em;
+    padding: 0.5em;
+}
+
+i:hover {
+    border: solid rgb(0, 0, 0) 0.1em;
+
+    .side {
+        display: initial;
+    }
+
+}
+
+a:hover {
+    text-decoration: none;
+    font-size: large;
+    margin: 1em;
+    background-color: rgb(28, 172, 28);
+    padding: 0.4em;
+    border: solid black 0.1em;
+    border-radius: 1em;
+}

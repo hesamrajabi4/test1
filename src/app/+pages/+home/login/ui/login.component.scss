@@ -1,0 +1,65 @@
+.berand {
+    text-align: center;
+    font-size: xx-large;
+    font-family: "Times New Roman", Times, serif;
+    padding: 0em;
+    margin: 0.0em 1em 1em 1em;
+    color: aliceblue;
+    border-radius: 2em;
+    border: solid rgb(16, 155, 16) 0.3em;
+}
+
+input {
+    border: solid rgb(0, 0, 0) 0.1em;
+    border-radius: 0.3em;
+    margin: 0.5em;
+    text-align: right;
+    font-size: large;
+}
+
+@keyframes nam_is_comming {
+    0% {
+        transform: translate(200%, 0%);
+    }
+
+    100% {
+        transform: translate(0%, 0%);
+    }
+}
+
+.nam {
+    box-shadow: 0.4em 0.4em;
+    border-radius: 0.8em;
+    text-align: center;
+    font-size: large;
+    background-color: dimgrey;
+    padding: 2em;
+    margin: 8% 37%;
+    animation-name: nam_is_comming;
+    animation-duration: 1.5s;
+}
+
+button {
+    text-align: center;
+    border: solid rgb(255, 255, 255) 0.1em;
+    background-color: rgb(53, 112, 221);
+    width: 80%;
+    height: 2em;
+    border-radius: 0.7em;
+    font-size: large;
+}
+
+button:hover {
+    width: 83%;
+}
+
+.bazgasht {
+    margin: 1em;
+}
+
+a {
+    text-decoration: none;
+    font-size: large;
+    color: rgb(48, 43, 43);
+
+}

@@ -1,0 +1,27 @@
+<div class="hame ">
+
+    <input type="text" [(ngModel)]="inputText" placeholder="کار هایی امروز" />
+    <div>
+        <div class="aamal">
+            {{faaliat}} : تمام کار ها
+        </div>
+
+        <div class="aamal">
+            {{shode}} : کار های انجام شده
+        </div>
+
+        <div class="aamal">
+            {{nashode}} : کار های انجام نشده
+        </div>
+
+        <button (click)="anjam()" class="dokme"> ثبت </button>
+        <div> <button class="angam" (click)="dorost(0) ">انجام شد</button></div>
+        <div><button class="dont" (click)=" ghalat(0)">انجام نشد</button></div>
+
+        @for (name of karsList; track $index) {
+        <div class="darkhast ">{{ name}}</div>
+        }
+
+    </div>
+
+</div>

@@ -1,0 +1,26 @@
+.tex {
+
+  font-size: large;
+  padding: 1em;
+  border-radius: 1em;
+  text-align: right;
+  margin: 1% 42%;
+  background-color: rgb(255, 255, 255);
+  width: 12em;
+  height: 5em;
+  border: 0.1em solid black;
+  overflow-x: hidden;
+  /* Hide horizontal scrollbar */
+  overflow-y: scroll;
+  /* Add vertical scrollbar */
+}
+
+.barg {
+  text-align: center;
+}
+
+a {
+  text-decoration: none;
+  font-size: large;
+  color: rgb(48, 43, 43);
+}
